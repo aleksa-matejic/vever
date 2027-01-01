@@ -1,0 +1,18 @@
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* Fix RSD price field: currency symbol "RSD" was overlapping typed value in input */
+.field-type.number.formattedPrice {
+  .formattedPriceInput {
+    /* Increase left padding so "RSD" (3 chars) doesn't overlap the typed price */
+    padding-left: 3rem;
+  }
+}
